@@ -1,0 +1,11 @@
+{
+ "page": "history-terminal/dist/index.html",
+ "url": null,
+ "root": "history-terminal/dist",
+ "kind": "software",
+ "category": "interactive deep learning history",
+ "primary": "Explore timeline",
+ "rounds": 3,
+ "start": "2026-11-17T02:19:25.181Z",
+ "by": "gate.mjs --start"
+}

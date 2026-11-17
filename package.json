@@ -1,0 +1,11 @@
+{
+  "name": "deep-learning-history-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "node history-terminal/serve.cjs",
+    "start": "node history-terminal/serve.cjs",
+    "build": "npm --prefix history-terminal run build",
+    "test": "npm --prefix history-terminal test",
+    "check": "npm --prefix history-terminal run check"
+  }
+}
