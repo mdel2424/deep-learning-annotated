@@ -3,9 +3,9 @@
  "url": null,
  "root": "history-terminal/dist",
  "kind": "software",
- "category": "interactive deep learning history",
- "primary": "Explore timeline",
+ "category": "educational reading edition",
+ "primary": "Read the history",
  "rounds": 3,
- "start": "2026-11-17T02:19:25.181Z",
+ "start": "2026-11-17T03:31:36.673Z",
  "by": "gate.mjs --start"
 }

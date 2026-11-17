@@ -1,0 +1,415 @@
+{
+  "source": "https://people.idsia.ch/~juergen/deep-learning-history.html",
+  "sourceVersion": "IDSIA-22-22, v3 (2025)",
+  "retrieved": "2026-11-16",
+  "sourceSHA256": "cecc5fb28f8382eb7515815ef4b54ecfd97c502790db13d415294e337699b3b2",
+  "scope": "All main sections, substantive footnotes and subheadings; complete annotated bibliography. Numbered chronology remains a selected index.",
+  "sections": [
+    {
+      "anchor": "abstract",
+      "label": "Abstract",
+      "targets": [
+        "mathematics-why-histories-of-ai-change"
+      ],
+      "ideas": [
+        "Credit assignment in learning and history",
+        "Neural learning and cybernetics",
+        "A participant’s perspective and possible bias"
+      ]
+    },
+    {
+      "anchor": "intro",
+      "label": "§1",
+      "targets": [
+        "mathematics-why-histories-of-ai-change"
+      ],
+      "ideas": [
+        "Changing historical emphasis: symbolic AI, statistical ML, and neural learning",
+        "Dartmouth versus earlier practical AI, Macy, and Paris",
+        "Biological analogy versus engineering origins",
+        "Invention, rediscovery, attribution, and self-correction"
+      ]
+    },
+    {
+      "anchor": "chainrule",
+      "label": "§2",
+      "targets": [
+        "mathematics-credit-assignment-starts-with-calculus",
+        "mathematics-fitting-observations-before-neural-networks"
+      ],
+      "ideas": [
+        "Leibniz and l’Hospital; chain rule versus efficient backpropagation",
+        "Cauchy, Hadamard, Robbins–Monro",
+        "Archimedes, Kerala school, Leibniz–Newton publication history",
+        "Arithmetic machines, memory, binary computation, algebra of thought"
+      ]
+    },
+    {
+      "anchor": "firstnn",
+      "label": "§3",
+      "targets": [
+        "mathematics-fitting-observations-before-neural-networks",
+        "early-networks-learning-an-output-is-different-from-learning-a-representation"
+      ],
+      "ideas": [
+        "Least squares as retrospective linear-neural equivalence",
+        "Weighted sums, squared error, and generalization; Ceres",
+        "Gauss’s mathematical contributions and the timing of neuron terminology",
+        "Konorski, Hebb, Farley–Clark, perceptron, Adaline, Pandemonium",
+        "Engineering origins rather than a required biological inspiration"
+      ]
+    },
+    {
+      "anchor": "rnn",
+      "label": "§4",
+      "targets": [
+        "early-networks-feedback-comes-before-learned-memory",
+        "early-networks-association-equilibrium-and-sequences"
+      ],
+      "ideas": [
+        "Lenz–Ising equilibrium and feedback architecture",
+        "McCulloch–Pitts and Kleene",
+        "Adaptive associations versus sequence processing",
+        "Turing’s unpublished learning and evolution ideas; Descartes test note"
+      ]
+    },
+    {
+      "anchor": "learningRNN",
+      "label": "§4 · Learning RNNs",
+      "targets": [
+        "early-networks-association-equilibrium-and-sequences"
+      ],
+      "ideas": [
+        "Amari 1972 and the later Amari–Hopfield comparison",
+        "Grossberg, Marr, Kohonen, Nakano",
+        "Static equilibrium versus sequence-processing generalization"
+      ]
+    },
+    {
+      "anchor": "mlp",
+      "label": "§5",
+      "targets": [
+        "early-networks-feedback-comes-before-learned-memory",
+        "early-networks-learning-an-output-is-different-from-learning-a-representation"
+      ],
+      "ideas": [
+        "Fixed randomized hidden features versus learned hidden representations",
+        "Rosenblatt, Joseph, Steinbuch, Selfridge",
+        "Extreme learning machines attribution dispute",
+        "Back-propagating errors terminology versus a working general algorithm"
+      ]
+    },
+    {
+      "anchor": "1stdl",
+      "label": "§6",
+      "targets": [
+        "deep-learning-growing-a-hierarchy"
+      ],
+      "ideas": [
+        "Ivakhnenko–Lapa, GMDH, polynomial/multiplicative units",
+        "Layer growth, regression, validation, pruning, learned depth/width",
+        "Local learning without a global backward pass",
+        "Soviet research context and comparisons with later layer-wise training"
+      ]
+    },
+    {
+      "anchor": "2nddl",
+      "label": "§7",
+      "targets": [
+        "deep-learning-growing-a-hierarchy"
+      ],
+      "ideas": [
+        "Amari–Saito non-incremental SGD and nonlinear classification",
+        "Five-layer arrangement with two trainable layers",
+        "Tsypkin and Galushkin; supervised versus reward-based optimization"
+      ]
+    },
+    {
+      "anchor": "backprop",
+      "label": "§8",
+      "targets": [
+        "deep-learning-calculating-many-derivatives-efficiently"
+      ],
+      "ideas": [
+        "Kelley, Dreyfus, Bryson versus general sparse reverse accumulation",
+        "Linnainmaa 1970; Werbos 1982 versus 1974 thesis",
+        "Rumelhart–Hinton–Williams popularization",
+        "2010 GPU plain-backprop result without pretraining",
+        "Minsky–Papert abandonment narrative and attribution criticisms"
+      ]
+    },
+    {
+      "anchor": "cnn",
+      "label": "§9",
+      "targets": [
+        "vision-the-same-feature-in-different-places",
+        "vision-when-hardware-changed-the-experiments"
+      ],
+      "ideas": [
+        "Fukushima, Hubel–Wiesel, unsupervised Neocognitron",
+        "Waibel TDNN, Homma terminology, Zhang 2D CNN, LeCun ZIP codes",
+        "Average versus max pooling, Yamaguchi, Weng",
+        "Householder piecewise linear activations and Fukushima ReLUs",
+        "Japan’s research/funding context and Fifth Generation contrast",
+        "GPU progression, DanNet contests, steel defects, medical scanning",
+        "AlexNet, VGG, ResNet and the meaning of benchmark-specific superiority"
+      ]
+    },
+    {
+      "anchor": "graph",
+      "label": "§10",
+      "targets": [
+        "deep-learning-learning-over-graphs-and-with-stochastic-connections"
+      ],
+      "ideas": [
+        "von der Malsburg fast weights",
+        "Pollack, Sperduti, Goller, Küchler structured/graph networks",
+        "Stochastic delta rule and dropout ancestry",
+        "Other recurrent derivative methods and memory research"
+      ]
+    },
+    {
+      "anchor": "gan",
+      "label": "§11",
+      "targets": [
+        "memory-learning-from-what-happens-next",
+        "memory-curiosity-world-models-and-disentangling-data",
+        "acting-world-models-and-rewards-over-time"
+      ],
+      "ideas": [
+        "Generative adversarial controller–predictor minimax learning",
+        "Curiosity and boredom; online world-model planning",
+        "Earlier adversarial methods and HMM generative models",
+        "1990/91 versus 2014 GAN priority argument and image-generation novelty",
+        "Abstract experiments; learning progress, information gain, compression, PowerPlay",
+        "Predictability minimization and disentangling",
+        "GAN applications and latent-diffusion connection"
+      ]
+    },
+    {
+      "anchor": "subgoal",
+      "label": "§12",
+      "targets": [
+        "acting-commands-subgoals-and-different-time-scales"
+      ],
+      "ideas": [
+        "Start/goal commands, evaluator, differentiable subgoal generator",
+        "Hierarchical action planning, abstraction, and time scales",
+        "Recurrent subgoal sequences",
+        "Selective attention, self-invented tasks, upside-down RL and goal-conditioned variants"
+      ]
+    },
+    {
+      "anchor": "transformer",
+      "label": "§13",
+      "targets": [
+        "attention-a-network-that-changes-its-own-working-memory",
+        "attention-looking-back-at-the-relevant-context",
+        "attention-learning-the-learning-rule"
+      ],
+      "ideas": [
+        "FROM/TO keys and values, additive outer-product memory, queries",
+        "ULTRA and fast-weight programmers; recurrent attention terminology",
+        "Linear versus dense quadratic attention and parallelism",
+        "LSTM sequence-to-sequence, softmax attention, 2017 Transformer",
+        "2020/21 linear-Transformer terminology and equivalence",
+        "DeltaNet and 2021–25 fast-weight extensions",
+        "1987 meta-learning and 1992 onward self-referential learning rules"
+      ]
+    },
+    {
+      "anchor": "unsupdl",
+      "label": "§14",
+      "targets": [
+        "memory-learning-from-what-happens-next",
+        "memory-transferring-a-teacher-s-knowledge",
+        "acting-from-recurrent-policies-to-learned-internal-computation"
+      ],
+      "ideas": [
+        "RNN computational generality versus a fixed feedforward pass",
+        "Neural Sequence Chunker / History Compressor",
+        "Unexpected inputs, compression, abstraction, self-organized time scales",
+        "Depth exceeding 1000 and continuous 1993 version",
+        "Description-length link to 2006 deep belief networks",
+        "Self-supervised pretraining and downstream learning"
+      ]
+    },
+    {
+      "anchor": "distill",
+      "label": "§14 · Distillation",
+      "targets": [
+        "memory-transferring-a-teacher-s-knowledge",
+        "acting-from-recurrent-policies-to-learned-internal-computation"
+      ],
+      "ideas": [
+        "1991 teacher–student collapsing/compression, rehearsal, different time scales",
+        "Later distillation and cloning",
+        "2015 prompt engineer, 2018 consolidation, and attributed DeepSeek connection"
+      ]
+    },
+    {
+      "anchor": "vanish",
+      "label": "§15",
+      "targets": [
+        "memory-why-the-past-can-disappear"
+      ],
+      "ideas": [
+        "Hochreiter’s 1991 vanishing/exploding-gradient analysis",
+        "Identity self-connection, weight 1, constant derivative path",
+        "Link to residual memory and the limits of the simplified experiment"
+      ]
+    },
+    {
+      "anchor": "lstm",
+      "label": "§16",
+      "targets": [
+        "memory-why-the-past-can-disappear",
+        "memory-probabilistic-language-and-the-reach-of-recurrent-models",
+        "vision-making-very-deep-networks-trainable"
+      ],
+      "ideas": [
+        "1991 derivation, 1995 report, 1997 LSTM, constant error carrousels",
+        "Gers forget gates, Graves speech, bidirectionality, full BPTT",
+        "CTC alignment, hybrid HMM distinction, 2009 handwriting contests",
+        "Android/on-device speech, translation and commercial applications",
+        "Citation counts as a limited impact proxy"
+      ]
+    },
+    {
+      "anchor": "text",
+      "label": "§16 · Language models",
+      "targets": [
+        "memory-probabilistic-language-and-the-reach-of-recurrent-models"
+      ],
+      "ideas": [
+        "Nakamura–Shikano word categories, Pollack embeddings, 1995 probabilistic text compression",
+        "2001 formal-language learning versus HMMs",
+        "2014 sequence-to-sequence, Google 2016, Facebook 2017",
+        "QuickType, Alexa, captions, replies, healthcare, inference workload"
+      ]
+    },
+    {
+      "anchor": "highway",
+      "label": "§16 · Highway Networks",
+      "targets": [
+        "vision-making-very-deep-networks-trainable"
+      ],
+      "ideas": [
+        "Recurrent residual paths unfolded into feedforward computation",
+        "May 2015 gated Highway Networks and hundreds of layers",
+        "December 2015 ResNet as an open-gated special case in the author’s account",
+        "Carry-path initialization and reported ImageNet comparison"
+      ]
+    },
+    {
+      "anchor": "core",
+      "label": "§16 · Residual paths",
+      "targets": [
+        "vision-making-very-deep-networks-trainable"
+      ],
+      "ideas": [
+        "Credit assignment path depth and constant error flow",
+        "1991 → 1997 → 1999 → 2005 → May/December 2015 lineage",
+        "Architectural relationship versus identical systems"
+      ]
+    },
+    {
+      "anchor": "rl",
+      "label": "§17",
+      "targets": [
+        "acting-learning-to-act",
+        "acting-world-models-and-rewards-over-time",
+        "acting-from-recurrent-policies-to-learned-internal-computation"
+      ],
+      "ideas": [
+        "General unknown, delayed, partially observed reward setting",
+        "Monte Carlo, DP, evolution, alpha–beta, control, SGD, universal search",
+        "Neural approximators, TD, policy gradients, Markov versus history-dependent state",
+        "TD-Gammon, Go/chess, LSTM policy gradients, Dactyl, Five, AlphaStar",
+        "World models, hierarchical abstractions, learned internal computation and distilled thinking"
+      ]
+    },
+    {
+      "anchor": "hardware",
+      "label": "§18",
+      "targets": [
+        "vision-when-hardware-changed-the-experiments",
+        "hardware-from-gears-to-programmable-computation",
+        "hardware-transistors-integrated-circuits-and-parallel-work"
+      ],
+      "ideas": [
+        "Antikythera, Heron, Leibniz, Torres y Quevedo",
+        "Zuse patents, Z3, binary relays, idealized universality and conditional-jump workaround",
+        "ABC, Colossus, Mark I, ENIAC, Manchester Baby, stored instructions",
+        "Lilienfeld, Jacobi, Kilby, Noyce, ICs and GPUs",
+        "Compute-price trend versus Moore’s law",
+        "Raw brain-compute extrapolation and Bremermann bound"
+      ]
+    },
+    {
+      "anchor": "theory",
+      "label": "§19",
+      "targets": [
+        "theory-formal-languages-and-limits-of-deduction",
+        "theory-prediction-short-descriptions-and-universal-search"
+      ],
+      "ideas": [
+        "Leibniz/Boole, Frege, Cantor, Skolem, Herbrand, Gödel incompleteness and general recursion",
+        "Church lambda calculus/undecidability, Turing and Post universal models, Lisp",
+        "Plankalkül, chess and theorem proving; Newell–Simon and expert systems",
+        "Solomonoff prediction, Kolmogorov complexity, Laplacian inference and computational infeasibility",
+        "Time-bounded prediction and universal search",
+        "Hutter universal RL and asymptotic speed theorem with formal assumptions",
+        "2003 Gödel Machine proof-based self-improvement and limits of practical optimality"
+      ]
+    },
+    {
+      "anchor": "future",
+      "label": "§20",
+      "targets": [
+        "future-a-proposed-pattern-of-accelerating-change",
+        "future-physical-intelligence-and-self-reproducing-industry",
+        "future-solar-system-factories-and-the-cosmic-horizon",
+        "future-goals-human-futures-and-future-historians"
+      ],
+      "ideas": [
+        "Quartering intervals toward speculative Omega, with cosmic/biological/technical waypoints",
+        "Steam, telephone, germ theory, fertilizer and population",
+        "1990 geopolitical/digital context, own research, 2029/2040 predictions",
+        "Physical competence, conversational-test critique, teachable robots, labor and income possibilities",
+        "Physical self-replication lineage, supply chain, hardware versus software, large-to-small development",
+        "Inherited human infrastructure and evolving machine societies",
+        "Moon/Mercury resource scenario, thermal control, mass drivers, habitats, sails, waste heat, energy beaming",
+        "Expansion timescales, radio transfer, physics/cosmology limits",
+        "Fermi paradox, discarded dark-structure/dark-matter conjectures, first-civilization responsibility",
+        "AI-risk fiction, orthogonal interests, curiosity/protection argument, resource conflicts",
+        "Diverse goal ecologies, paperclip critique, selection of utility functions",
+        "Mind uploads, transformation beyond human identity, 55-billion-year cosmic image",
+        "Near-term health and AI for All; future historians revising present narratives"
+      ]
+    },
+    {
+      "anchor": "ack",
+      "label": "§21",
+      "targets": [
+        "future-goals-human-futures-and-future-historians"
+      ],
+      "ideas": [
+        "Earlier AI Blog essays, expert reviewers, corrections and publication archives",
+        "Attribution and CC BY-NC-SA 4.0"
+      ]
+    },
+    {
+      "anchor": "references",
+      "label": "§22",
+      "targets": [
+        "original-bibliography"
+      ],
+      "ideas": [
+        "All 705 nonempty original bibliography records, including substantive annotations",
+        "Original wording retained; relative links resolved, whitespace/formatting normalized",
+        "Repeated original anchors disambiguated locally; no reference deletion"
+      ]
+    }
+  ]
+}

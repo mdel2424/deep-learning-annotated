@@ -1,0 +1,7 @@
+node_modules/
+shots/
+.taste-skill/
+*.tar.gz
+/dist/
+/deep-learning-history.html
+/.openai/

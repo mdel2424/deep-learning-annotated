@@ -1,0 +1,14 @@
+{
+  "name": "deep-learning-history-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "npm run build",
+    "dev": "node serve.cjs",
+    "prestart": "npm run build",
+    "start": "node serve.cjs",
+    "build": "node build-reading.cjs && node export-standalone.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "check": "node --check src/app.js && node --check src/reading-labs.js && node --check src/data.js && node --check src/model.js && node --input-type=module --check < src/assets/motion/motion.js && node --check build-reading.cjs && node --check export-standalone.cjs && node --check serve.cjs"
+  }
+}
