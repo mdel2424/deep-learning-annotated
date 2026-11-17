@@ -1,6 +1,6 @@
 # Model and content boundaries
 
-All displayed experiment results come from `src/model.js`, copied to `src/model.js` (copied to `dist/model.js` at build time) during the build. The demonstrations do not load or train a large neural network and are not replications of paper benchmarks.
+All displayed experiment results come from `src/model.js`, copied to `dist/model.js` during the build. The demonstrations do not load or train a large neural network and are not replications of paper benchmarks.
 
 | Object | Classification | Boundary |
 | --- | --- | --- |
@@ -11,7 +11,7 @@ All displayed experiment results come from `src/model.js`, copied to `src/model.
 | Attention | Computed / simplified | One scaled dot-product head over five tokens; hand-set 2D query/key vectors; no learned embeddings, value aggregation, positional encoding or output network. Causal masking is real. Temperature is a teaching control. |
 | Convolution | Computed / simplified | Valid cross-correlation (the convention commonly called convolution in CNNs), stride one, one channel, 3×3 kernel, no padding or activation. |
 
-History dates use first public paper/report where available, with ranges and approximate dates preserved. Original work, later popularization and current releases have separate records. Selected early priority claims are labeled as the source author's interpretation. New material is a curated extension, not an exhaustive or automatically updated census. Source checks: 16 November 2026. Frontier model claims are attributed to their producers; no cross-model benchmark ranking is asserted.
+History dates use first public paper/report where available, with ranges and approximate dates preserved. Original work, later popularization and current releases have separate records. The article distinguishes mathematical antecedents, publication records, implementations, and later adoption. Original priority arguments remain accessible in the preserved archive. New material is a curated extension, not an exhaustive or automatically updated census. Source checks: 16 November 2026. Frontier model claims are attributed to their producers; no cross-model benchmark ranking is asserted.
 
 The revised site is a static reading edition. Historical portraits are served from the original source, with attribution in the article and footer. Continuous text is readable without JavaScript; optional experiments mount within their related chapters. The recent-research chapter is distinguished from the reorganized historical account.
 

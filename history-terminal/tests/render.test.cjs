@@ -49,6 +49,8 @@ test('the portable HTML embeds its code and font, preserving the article and opt
  assert.doesNotMatch(portable,/<script[^>]+src=/);
  assert.doesNotMatch(portable,/<link rel="stylesheet"/);
  assert.match(portable,/data:font\/ttf;base64,/);
+ assert.equal((portable.match(/src="data:image\/(?:jpeg|png);base64,/g)||[]).length,9,'all nine portraits are embedded in the portable edition');
+ assert.doesNotMatch(portable,/src="assets\/portraits\//,'portable portraits do not depend on a neighboring asset folder');
  assert.equal((portable.match(/data-source="original-essay"/g)||[]).length,9);
  const scripts=[...portable.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m[1]);
  const app=application(scripts.slice(-3));app.c.ReadingLabs.mount('attention',app.host);

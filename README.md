@@ -43,4 +43,4 @@ The [coverage audit](history-terminal/SOURCE-COVERAGE.md) maps every original se
 
 ## Attribution
 
-Historical text is an attributed adaptation under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); image rights remain with their original sources. Portraits load from the original website and require an internet connection. Article text, navigation, fonts, chronology, and numerical experiments are included in the build.
+Historical text is an attributed adaptation under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); image rights remain with their original sources. Portraits are bundled locally with source credits and retain their full image frames. The portable HTML embeds all nine portraits and Liberation Mono, so the reading edition and experiments also work offline. Font licensing is included in `history-terminal/src/assets/FONT-LICENSE.txt`.

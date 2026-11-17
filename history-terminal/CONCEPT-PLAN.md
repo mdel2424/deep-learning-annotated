@@ -1,17 +1,9 @@
-# Reading edition design
+# Annotated history: final direction
 
-Kind: educational reading website. Main action: Read the history.
+A scholarly reading site with Liberation Mono throughout, a black-and-white palette, and a naturally scrolling article. Thirteen thematic chapters use dated technical headings, with primary-source research integrated into the historical threads. Source attribution lives in citations and references; the article centers ideas, mechanisms, and evidence.
 
-The user's revision takes precedence over the skill's company-page defaults: mostly black and white; original historical photographs; long, naturally scrollable text; a simple reorganization of Jürgen Schmidhuber's essay. The former application views are replaced with a continuous static article. No fixed screen heights, workspace navigation, cards or separate experiment workspace.
+The contents list remains sticky and scrolls within short desktop viewports. On phones it becomes a native expandable menu. Historical portrait names remain visible as scholarly identification. Images are bundled locally; full original frames are displayed with contain sizing, preserving faces and source labels. The portable edition embeds the pictures and font.
 
-Design: black ground, white headings, gray rules, local Liberation Mono typography throughout, including prose, headings, navigation, dates, and experiments. A five-portrait opening gallery, four contextual original photographs, a chapter index, and eleven reading chapters. Captions identify historical subjects; this scholarly identification adapts the skill's no-caption guideline to the user's requirement to preserve the source photographs. Original images keep their appearance. No generated artwork or stand-in photographs.
+The 2015 survey supplies credit-assignment paths and recurring themes. New material extends optimization, representation learning, generative modeling, action learning, systems, science, and robotics through the research cutoff. The final chapter labels long-range hypotheses and scenarios. The full original annotated bibliography is retained in an expandable appendix.
 
-Organization: mathematical foundations; early networks and computation; hidden layers and backpropagation; prediction and memory; vision and hardware; fast weights and attention; recent research. A searchable chronology and selected references follow the essay. Citations link to the reading list. The source text's attribution and CC BY-NC-SA license are explicit. Recent additions remain distinguishable.
-
-Four optional experiments open inline. Numerical mechanisms and the original fidelity boundaries remain unchanged. Only one experiment mounts at a time; closing or switching pauses training and clears replay timers. The reading itself is available without JavaScript. The portrait URLs require internet access.
-
-Motion: the existing skill's hover/press and hero entrance remain. No scroll effects or theatrical moments are added: the user's request is simple reading. The chapter index marks the currently visible chapter without animating content. Reduced motion retains all content and controls.
-
-Content expansion: all original discussion sections and substantive footnotes are mapped in SOURCE-COVERAGE.md. Dedicated chapters restore goals and action planning, hardware, theory, and the speculative cosmic perspective. The recent-research extension remains separate. All 705 original bibliography records and annotations are retained in a native expandable appendix. The sidebar scrolls within the viewport when needed; bibliography links wrap at narrow widths.
-
-Monospace revision: the existing embedded Liberation Mono font now supplies all typography. Display sizes and tracking are adjusted to fit its wider glyphs; body copy uses a smaller size with generous leading, and portrait captions stack their date below the name. The black-and-white palette and all historical content remain in place.
+See RESEARCH-NOTES.md, SOURCE-COVERAGE.md, and QA.md for evidence and verification.

@@ -1,0 +1,31 @@
+Historical portraits
+
+Source: Jürgen Schmidhuber’s Annotated History of Modern AI and Deep Learning.
+Images retain their original rights and source attribution. The original image files are preserved without alteration.
+
+legendre178x288.jpg
+https://people.idsia.ch/~juergen/legendre178x288.jpg
+
+ising178x288.jpg
+https://people.idsia.ch/~juergen/ising178x288.jpg
+
+rosenblatt178x288.jpg
+https://people.idsia.ch/~juergen/rosenblatt178x288.jpg
+
+ivakhnenko178x288.jpg
+https://people.idsia.ch/~juergen/ivakhnenko178x288.jpg
+
+amari178+6x288.jpg
+https://people.idsia.ch/~juergen/amari178%2B6x288.jpg
+
+cauchy178+6x288.jpg
+https://people.idsia.ch/~juergen/cauchy178%2B6x288.jpg
+
+turing178x178.jpg
+https://people.idsia.ch/~juergen/turing178x178.jpg
+
+kelley178x288.jpg
+https://people.idsia.ch/~juergen/kelley178x288.jpg
+
+wei-zhang-1988-osaka.png
+https://people.idsia.ch/~juergen/wei-zhang-1988-osaka.png

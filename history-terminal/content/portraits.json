@@ -1,0 +1,56 @@
+{
+  "legendre178x288.jpg": {
+    "file": "assets/portraits/legendre178x288.jpg",
+    "width": 178,
+    "height": 288,
+    "source": "https://people.idsia.ch/~juergen/legendre178x288.jpg"
+  },
+  "ising178x288.jpg": {
+    "file": "assets/portraits/ising178x288.jpg",
+    "width": 178,
+    "height": 288,
+    "source": "https://people.idsia.ch/~juergen/ising178x288.jpg"
+  },
+  "rosenblatt178x288.jpg": {
+    "file": "assets/portraits/rosenblatt178x288.jpg",
+    "width": 178,
+    "height": 288,
+    "source": "https://people.idsia.ch/~juergen/rosenblatt178x288.jpg"
+  },
+  "ivakhnenko178x288.jpg": {
+    "file": "assets/portraits/ivakhnenko178x288.jpg",
+    "width": 178,
+    "height": 288,
+    "source": "https://people.idsia.ch/~juergen/ivakhnenko178x288.jpg"
+  },
+  "amari178%2B6x288.jpg": {
+    "file": "assets/portraits/amari178+6x288.jpg",
+    "width": 184,
+    "height": 288,
+    "source": "https://people.idsia.ch/~juergen/amari178%2B6x288.jpg"
+  },
+  "cauchy178%2B6x288.jpg": {
+    "file": "assets/portraits/cauchy178+6x288.jpg",
+    "width": 184,
+    "height": 288,
+    "source": "https://people.idsia.ch/~juergen/cauchy178%2B6x288.jpg"
+  },
+  "turing178x178.jpg": {
+    "file": "assets/portraits/turing178x178.jpg",
+    "width": 178,
+    "height": 178,
+    "source": "https://people.idsia.ch/~juergen/turing178x178.jpg"
+  },
+  "kelley178x288.jpg": {
+    "file": "assets/portraits/kelley178x288.jpg",
+    "width": 178,
+    "height": 288,
+    "source": "https://people.idsia.ch/~juergen/kelley178x288.jpg"
+  },
+  "wei-zhang-1988-osaka.png": {
+    "file": "assets/portraits/wei-zhang-1988-osaka.png",
+    "width": 178,
+    "height": 178,
+    "source": "https://people.idsia.ch/~juergen/wei-zhang-1988-osaka.png"
+  }
+}
