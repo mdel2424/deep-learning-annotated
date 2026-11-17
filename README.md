@@ -1,6 +1,6 @@
 # The Long History of Deep Learning
 
-An annotated technical history of deep learning, researched through 16 November 2026, following the dated format and credit-assignment framework of the [2015 survey](https://arxiv.org/abs/1404.7828). Thirteen chapters cover all sections of the source essay, combining rewritten prose, nine historical portraits, source citations, four optional experiments, and a searchable chronology of 76 milestones.
+A reading edition of [Annotated History of Modern AI and Deep Learning](https://people.idsia.ch/~juergen/deep-learning-history.html), version 3 (2025). Ten chapters reorganize its subjects into continuous prose with dated headings, nine historical portraits, four optional experiments, and a searchable chronology of 32 selected milestones.
 
 ## Run locally
 
@@ -39,7 +39,7 @@ Both `history-terminal/dist/` and `history-terminal/deep-learning-history.html` 
 
 ## Source coverage
 
-The [coverage audit](history-terminal/SOURCE-COVERAGE.md) maps every original section and substantive subheading to the reading edition. It includes the technical history, footnotes, hardware and theoretical foundations, and the author’s speculative concluding perspective. All 705 original bibliography records and their annotations appear in an expandable appendix. Research updates are integrated by topic and cite primary papers. Long-range scenarios are labeled as hypotheses. See [research notes](history-terminal/RESEARCH-NOTES.md) for scope and provenance. The 76-item chronology remains a selected index.
+The [coverage audit](history-terminal/SOURCE-COVERAGE.md) maps the original sections and substantive subheadings to the reading edition. The page follows the linked 2025 history, including its theory, hardware, and long-range perspective. The broad independent research expansion has been removed. Only brief explanatory clarifications supplement the source; forecasts remain labeled as hypotheses. All 705 original bibliography records and their annotations are preserved in an expandable appendix. See [editorial scope notes](history-terminal/RESEARCH-NOTES.md). The 32-item chronology is a selected index.
 
 ## Attribution
 

@@ -47,9 +47,10 @@ test('cross-correlation has correct shape, edge behavior, sign and linearity',()
 test('archive references, dates, eras and source links are internally consistent',()=>{
  const ids=D.events.map(e=>e.id);
  assert.equal(new Set(ids).size,ids.length);
- assert.equal(D.events.length,76);
- assert.equal(Object.keys(D.sources).length,66);
+ assert.equal(D.events.length,32);
+ assert.equal(Object.keys(D.sources).length,20);
  D.events.forEach((e,i)=>{
+  assert.ok(e.year<=2025,'chronology remains within the 2025 source edition');
   if(i)assert.ok(e.year>=D.events[i-1].year);
   assert.ok(D.sources[e.source],e.source);
   const era=D.eras.find(r=>r.id===e.era);

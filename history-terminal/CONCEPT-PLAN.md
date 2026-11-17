@@ -1,6 +1,6 @@
 # Annotated history: final direction
 
-A scholarly reading site with Liberation Mono throughout, a black-and-white palette, and a naturally scrolling article. Thirteen thematic chapters use dated technical headings, with primary-source research integrated into the historical threads. Source attribution lives in citations and references; the article centers ideas, mechanisms, and evidence.
+A scholarly reading site with Liberation Mono throughout, a black-and-white palette, and a naturally scrolling article. Ten thematic chapters use dated technical headings, following the linked 2025 history, with only limited explanatory clarifications. Source attribution lives in citations and references; the article centers ideas, mechanisms, and evidence.
 
 The contents list remains sticky and scrolls within short desktop viewports. On phones it becomes a native expandable menu. Historical portrait names remain visible as scholarly identification. Images are bundled locally; full original frames are displayed with contain sizing, preserving faces and source labels. The portable edition embeds the pictures and font.
 

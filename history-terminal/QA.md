@@ -10,7 +10,7 @@ npm test
 
 ## Current checks
 
-- A clean build generates 13 chapters, 76 selected chronology milestones, and 66 selected reference sources. All build/syntax checks and four test files pass.
+- A clean build generates 10 chapters, 32 selected chronology milestones, and 20 selected reference sources. All build/syntax checks and four test files pass.
 - Coverage checks retain all 28 original section/subheading mappings and all 705 archived bibliography records in the hosted and portable editions. Tests do not independently prove semantic completeness or historical priority.
 - Numerical and reading tests cover the four experiment models, mounting, search, unique identifiers, internal anchors, and portable code/font embedding.
 - Deployment checks resolve HTML, CSS, and dynamic JavaScript asset references beneath both a site root and `/deep-learning-annotated/`.
@@ -23,6 +23,6 @@ The final automated desktop/mobile browser pass could not complete in this envir
 
 Earlier verification notes recorded a desktop/mobile pass before these final revisions. The design skill’s earlier gate also failed to execute child processes in its sandbox; neither record is presented as validation of the final layout.
 
-## Research scope
+## Editorial scope
 
-Evidence was checked through 16 November 2026. See [RESEARCH-NOTES.md](RESEARCH-NOTES.md) for the 2015 framework, integrated primary research, publication/version distinctions, and the separation of documented capabilities from long-range scenarios. The website remains undeployed by this task.
+The linked 2025 history is the content boundary. Independent later research sections, reference additions, and chronology records have been removed. Every article subsection maps to at least one original section, and chronology years do not exceed 2025. See [editorial scope notes](RESEARCH-NOTES.md) for retained clarifications and provenance. The website remains undeployed by this task.

@@ -16,10 +16,10 @@ function application(scripts){
 test('the reading edition contains continuous chapters, original portraits, working anchors and references',()=>{
  assert.match(html,/<meta name="theme-color" content="#000000">/);
  assert.match(html,/The long history<br>of deep learning/);
- assert.equal((html.match(/class="reading-chapter"/g)||[]).length,13);
+ assert.equal((html.match(/class="reading-chapter"/g)||[]).length,10);
  assert.equal((html.match(/data-source="original-essay"/g)||[]).length,9);
  assert.equal((html.match(/data-experiment="/g)||[]).length,4);
- assert.equal((html.match(/class="chronology-entry"/g)||[]).length,76);
+ assert.equal((html.match(/class="chronology-entry"/g)||[]).length,32);
  assert.doesNotMatch(html,/class="sidebar"|Workspace|Search the archive|data-view=/);
  assert.match(html,/CC BY-NC-SA 4.0/);
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
@@ -38,10 +38,10 @@ test('inline demos mount and chronology filtering uses the rendered records',()=
  assert.match(app.node('#attention-status').textContent,/total 100%/);
  assert.match(app.node('#convolution-readout').textContent,/Output \[2, 2\] = 4/);
  const search=app.node('#timeline-search');
- search.value='DeepSeek';search.fire('input');assert.equal(app.node('#timeline-count').textContent,'1 of 76 milestones');
+ search.value='DeepSeek';search.fire('input');assert.equal(app.node('#timeline-count').textContent,'1 of 32 milestones');
  assert.equal(app.entries.filter(e=>!e.hidden).length,1);
  search.value='nonexistent example';search.fire('input');assert.equal(app.node('#no-results').hidden,false);
- search.value='';search.fire('input');assert.equal(app.entries.filter(e=>!e.hidden).length,76);
+ search.value='';search.fire('input');assert.equal(app.entries.filter(e=>!e.hidden).length,32);
  for(const id of ['#regression-plot','#memory-plot'])assert.doesNotMatch(app.node(id).innerHTML,/NaN|Infinity/);
 });
 test('the portable HTML embeds its code and font, preserving the article and optional experiments',()=>{

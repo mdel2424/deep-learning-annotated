@@ -2,7 +2,7 @@
 
 Source: [Annotated History of Modern AI and Deep Learning](https://people.idsia.ch/~juergen/deep-learning-history.html), IDSIA-22-22, v3 (2025). Retrieved 16 November 2026.
 
-The edition preserves the historical topics while recasting the prose as a dated technical survey. New primary research is integrated by subject; see [RESEARCH-NOTES.md](RESEARCH-NOTES.md) for the 2015 framework and subsequent developments. Speculation is labeled as hypotheses and scenarios. The original bibliography preserves the source’s wording and priority arguments; the main text does not speak on the original author’s behalf. The chronology is a selected index, not the coverage boundary.
+The edition follows the linked 2025 source and preserves its historical topics while recasting the prose into dated technical sections. Independent research expansions have been removed; only limited explanatory clarifications remain. See [editorial scope notes](RESEARCH-NOTES.md). The original bibliography preserves the source’s wording and priority arguments, while the main text centers ideas and distinguishes speculative scenarios from established results. The chronology is a selected index, not the coverage boundary.
 
 All 705 nonempty bibliography records and their annotations are reproduced under CC BY-NC-SA 4.0 in the expandable original-bibliography appendix. This preserves additional ideas discussed only in those annotations. Links are resolved to their original destinations; formatting and whitespace are normalized. The source contains repeated S2S anchors; local reference IDs distinguish those occurrences.
 
