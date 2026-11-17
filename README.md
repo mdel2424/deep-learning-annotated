@@ -1,6 +1,6 @@
 # The Long History of Deep Learning
 
-A reading edition of [Annotated History of Modern AI and Deep Learning](https://people.idsia.ch/~juergen/deep-learning-history.html), version 3 (2025). Ten chapters reorganize its subjects into continuous prose with dated headings, nine historical portraits, four optional experiments, and a searchable chronology of 32 selected milestones.
+A reading edition of [Annotated History of Modern AI and Deep Learning](https://people.idsia.ch/~juergen/deep-learning-history.html) by Jürgen Schmidhuber, version 3 (2025). Ten chapters reorganize its subjects into continuous prose with dated headings, nine historical portraits, four optional experiments, and a searchable chronology of 32 selected milestones.
 
 ## Run locally
 
@@ -43,4 +43,4 @@ The [coverage audit](history-terminal/SOURCE-COVERAGE.md) maps the original sect
 
 ## Attribution
 
-Historical text is an attributed adaptation under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); image rights remain with their original sources. Portraits are bundled locally with source credits and retain their full image frames. The portable HTML embeds all nine portraits and Liberation Mono, so the reading edition and experiments also work offline. Font licensing is included in `history-terminal/src/assets/FONT-LICENSE.txt`.
+The opening byline credits Jürgen Schmidhuber as the original history’s author and identifies this page as an adapted reading edition. Historical text is an attributed adaptation under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); image rights remain with their original sources. Portraits are bundled locally with source credits and retain their full image frames. The portable HTML embeds all nine portraits and Liberation Mono, so the reading edition and experiments also work offline. Font licensing is included in `history-terminal/src/assets/FONT-LICENSE.txt`.

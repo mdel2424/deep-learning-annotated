@@ -12,7 +12,7 @@ npm test
 
 - A clean build generates 10 chapters, 32 selected chronology milestones, and 20 selected reference sources. All build/syntax checks and four test files pass.
 - Coverage checks retain all 28 original section/subheading mappings and all 705 archived bibliography records in the hosted and portable editions. Tests do not independently prove semantic completeness or historical priority.
-- Numerical and reading tests cover the four experiment models, mounting, search, unique identifiers, internal anchors, and portable code/font embedding.
+- Numerical and reading tests cover the four experiment models, mounting, taking a gradient step without answering the optional prediction, search, unique identifiers, internal anchors, and portable code/font embedding.
 - Deployment checks resolve HTML, CSS, and dynamic JavaScript asset references beneath both a site root and `/deep-learning-annotated/`.
 - All nine original portrait files were downloaded and visually inspected. `content/portraits.json` records their source URLs and true dimensions. They are bundled with the hosted site and embedded in the portable HTML, alongside Liberation Mono and its license.
 - Opening portraits use a consistent frame with `object-fit: contain`; chapter portraits retain their native aspect ratio. Fixed-height cover cropping has been removed across responsive breakpoints. Original image pixels are unchanged.

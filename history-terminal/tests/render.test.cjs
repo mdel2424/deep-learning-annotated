@@ -31,6 +31,13 @@ test('inline demos mount and chronology filtering uses the rendered records',()=
  for(const name of ['gradient','memory','vision','attention']){
   app.c.ReadingLabs.mount(name,app.host);
   assert.match(app.host.innerHTML,/id="lab-panel"/);
+  if(name==='gradient'){
+   const before=Number(app.node('#loss-value').textContent);
+   assert.equal(app.node('#gradient-step').disabled,false,'a reader can explore without answering the optional prediction');
+   app.node('#gradient-step').fire('click');
+   assert.ok(Number(app.node('#loss-value').textContent)<before,'the first update improves the fit at the default learning rate');
+   assert.equal(app.node('#step-value').textContent,1);
+  }
   app.c.ReadingLabs.close(app.host);
   assert.equal(app.host.innerHTML,'');
  }
