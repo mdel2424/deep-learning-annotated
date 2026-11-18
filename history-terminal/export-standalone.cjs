@@ -8,7 +8,7 @@ html=html.replace(/src="(assets\/portraits\/[^"]+)"/g,(_,name)=>{
 const fontLicense=read('assets/FONT-LICENSE.txt').replace(/--/g,'—');
 html=html.replace('</head>',()=>`<!-- Embedded font license: ${fontLicense} -->\n</head>`);
 const font=fs.readFileSync(path.join(root,'assets/mono.ttf')).toString('base64');
-const css=read('assets/motion/motion.css')+'\n'+read('style.css').replace("url('assets/mono.ttf')",()=>`url('data:font/ttf;base64,${font}')`);
+const css=read('assets/motion/motion.css')+'\n'+read('style.css').replace("url('assets/mono.ttf')",()=>`url('data:font/ttf;base64,${font}')`)+'\n'+read('reading-labs.css');
 html=html.replace(/\s*<link rel="stylesheet"[^>]+>/g,'');
 html=html.replace(/\s*<script defer src="(?:model|reading-labs|app)\.js"><\/script>/g,'');
 html=html.replace('</head>',()=>`<style>${css}</style>\n</head>`);

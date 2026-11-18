@@ -22,7 +22,20 @@ function followHash(){
 }
 window.addEventListener('hashchange',followHash);followHash();
 const search=$('#timeline-search'),entries=$$('.chronology-entry');
-if(search)search.addEventListener('input',()=>{const query=search.value.trim().toLowerCase();let count=0;entries.forEach(entry=>{const visible=entry.dataset.search.includes(query);entry.hidden=!visible;if(visible)count++;});$('#timeline-count').textContent=`${count} of ${entries.length} milestones`;$('#no-results').hidden=count!==0;});
+const searchText = text => text.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
+if (search) {
+ const searchable = entries.map(entry => [entry, searchText(entry.dataset.search)]);
+ search.addEventListener('input', () => {
+  const query = searchText(search.value.trim());
+  let count = 0;
+  for (const [entry, text] of searchable) {
+   entry.hidden = !text.includes(query);
+   if (!entry.hidden) count++;
+  }
+  $('#timeline-count').textContent = `${count} of ${entries.length} milestones`;
+  $('#no-results').hidden = count !== 0;
+ });
+}
 if('IntersectionObserver' in window){const links=$$('[data-chapter-link]');const observer=new IntersectionObserver(items=>{const visible=items.filter(i=>i.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top);if(!visible.length)return;links.forEach(link=>{if(link.dataset.chapterLink===visible[0].target.id)link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');});},{rootMargin:'-10% 0px -65% 0px',threshold:0});$$('.reading-chapter[id]').forEach(s=>observer.observe(s));}
 if(location.protocol!=='file:'&&!window.READING_STANDALONE)import('./assets/motion/motion.js').catch(()=>{});
 })();

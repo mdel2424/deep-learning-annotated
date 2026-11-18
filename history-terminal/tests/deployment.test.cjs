@@ -43,7 +43,7 @@ for(const prefix of ['/','/deep-learning-annotated/']){
     for(const match of text.matchAll(/import\(\s*['"]([^'"]+)['"]\s*\)/g))check(match[1],file);
    }
   }
-  for(const asset of ['style.css','app.js','reading-labs.js','model.js','favicon.svg','share.jpg','assets/mono.ttf','assets/motion/motion.css','assets/motion/motion.js']){
+  for(const asset of ['style.css','reading-labs.css','app.js','reading-labs.js','model.js','favicon.svg','share.jpg','assets/mono.ttf','assets/motion/motion.css','assets/motion/motion.js']){
    assert.ok(checked.has(asset),`expected deployed resource: ${asset}`);
   }
  });

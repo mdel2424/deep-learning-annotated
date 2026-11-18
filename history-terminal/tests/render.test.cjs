@@ -47,6 +47,8 @@ test('inline demos mount and chronology filtering uses the rendered records',()=
  const search=app.node('#timeline-search');
  search.value='DeepSeek';search.fire('input');assert.equal(app.node('#timeline-count').textContent,'1 of 32 milestones');
  assert.equal(app.entries.filter(e=>!e.hidden).length,1);
+ search.value='Toronto';search.fire('input');assert.equal(app.node('#timeline-count').textContent,'2 of 32 milestones');
+ search.value='Montreal';search.fire('input');assert.equal(app.node('#timeline-count').textContent,'1 of 32 milestones');
  search.value='nonexistent example';search.fire('input');assert.equal(app.node('#no-results').hidden,false);
  search.value='';search.fire('input');assert.equal(app.entries.filter(e=>!e.hidden).length,32);
  for(const id of ['#regression-plot','#memory-plot'])assert.doesNotMatch(app.node(id).innerHTML,/NaN|Infinity/);
